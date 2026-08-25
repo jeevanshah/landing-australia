@@ -18,3 +18,12 @@ This pilot uses **Vite + React + TypeScript**. The stack supports:
 - Utility-first styling with Tailwind CSS
 
 ## Getting Started
+
+## Cloudflare Workers deployment
+
+The production site is configured as a Cloudflare Worker with static assets.
+
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy`
+- Static asset directory: `dist`
+- Worker name: `landing-australia`
