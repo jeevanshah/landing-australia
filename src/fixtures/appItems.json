@@ -1,0 +1,134 @@
+[
+  {
+    "id": "app-001",
+    "name": "ArriveCAN",
+    "description": "Official Government of Canada app for travel and border entry requirements.",
+    "link": "https://www.canada.ca/en/services/immigration-citizenship.html",
+    "personaPriority": {
+      "newcomer": "essential",
+      "student": "recommended",
+      "worker": "recommended",
+      "family": "essential"
+    }
+  },
+  {
+    "id": "app-002",
+    "name": "Immigration, Refugees and Citizenship Canada (IRCC)",
+    "description": "Official IRCC portal for immigration applications and status tracking.",
+    "link": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+    "personaPriority": {
+      "newcomer": "essential",
+      "student": "essential",
+      "worker": "essential",
+      "family": "essential"
+    }
+  },
+  {
+    "id": "app-003",
+    "name": "Service Canada",
+    "description": "Access to government services including SIN applications and employment benefits.",
+    "link": "https://www.canada.ca/en/employment-social-development.html",
+    "personaPriority": {
+      "newcomer": "essential",
+      "worker": "essential",
+      "family": "recommended"
+    }
+  },
+  {
+    "id": "app-004",
+    "name": "Canada Revenue Agency (CRA)",
+    "description": "Tax filing, benefits, and credits management portal.",
+    "link": "https://www.canada.ca/en/revenue-agency.html",
+    "personaPriority": {
+      "worker": "essential",
+      "student": "recommended",
+      "family": "essential"
+    }
+  },
+  {
+    "id": "app-005",
+    "name": "Provincial Health Services",
+    "description": "Provincial health card registration and health services information.",
+    "link": "https://www.canada.ca/en/health-canada.html",
+    "personaPriority": {
+      "newcomer": "essential",
+      "family": "essential",
+      "worker": "recommended"
+    }
+  },
+  {
+    "id": "app-006",
+    "name": "Job Bank",
+    "description": "Government job search and employment resources platform.",
+    "link": "https://www.jobbank.gc.ca/",
+    "personaPriority": {
+      "newcomer": "recommended",
+      "worker": "essential",
+      "student": "recommended"
+    }
+  },
+  {
+    "id": "app-007",
+    "name": "Education and Training Resources",
+    "description": "Resources for education, credential recognition, and skills training.",
+    "link": "https://www.canada.ca/en/services/jobs/training.html",
+    "personaPriority": {
+      "student": "essential",
+      "newcomer": "recommended",
+      "worker": "recommended"
+    }
+  },
+  {
+    "id": "app-008",
+    "name": "Settlement Services",
+    "description": "Free settlement services for newcomers including language training and community resources.",
+    "link": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants.html",
+    "personaPriority": {
+      "newcomer": "essential",
+      "family": "essential"
+    }
+  },
+  {
+    "id": "app-009",
+    "name": "ICBC Driving",
+    "description": "British Columbia's auto insurance and driver licensing services.",
+    "link": "https://www.icbc.com/",
+    "personaPriority": {
+      "newcomer": "recommended",
+      "worker": "recommended",
+      "family": "recommended"
+    }
+  },
+  {
+    "id": "app-010",
+    "name": "CMHC Housing",
+    "description": "Canada Mortgage and Housing Corporation resources for renters and homeowners.",
+    "link": "https://www.cmhc-schl.gc.ca/",
+    "personaPriority": {
+      "newcomer": "recommended",
+      "family": "recommended"
+    }
+  },
+  {
+    "id": "app-011",
+    "name": "Financial Consumer Agency",
+    "description": "Financial education and banking resources for consumers.",
+    "link": "https://www.canada.ca/en/financial-consumer-agency.html",
+    "personaPriority": {
+      "newcomer": "recommended",
+      "student": "recommended",
+      "worker": "recommended",
+      "family": "recommended"
+    }
+  },
+  {
+    "id": "app-012",
+    "name": "Provincial Education Portal",
+    "description": "Provincial education resources for students and families.",
+    "link": "https://www2.gov.bc.ca/gov/content/education-training",
+    "personaPriority": {
+      "student": "essential",
+      "family": "recommended"
+    }
+  }
+]

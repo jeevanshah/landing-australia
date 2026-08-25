@@ -1,0 +1,110 @@
+[
+  {
+    "id": "reg-001",
+    "title": "Visa and Immigration Requirements",
+    "summary": "Overview of visa types, application processes, and immigration regulations for newcomers.",
+    "personas": ["newcomer", "student", "worker", "family"],
+    "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "This information is for general guidance only and may not reflect the most recent changes. Always verify with official government sources."
+  },
+  {
+    "id": "reg-002",
+    "title": "Work Permit Regulations",
+    "summary": "Rules and requirements for obtaining and maintaining work permits in Canada.",
+    "personas": ["worker", "student"],
+    "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Work permit regulations can change. Consult official sources or a licensed immigration consultant for current requirements."
+  },
+  {
+    "id": "reg-003",
+    "title": "Study Permit Requirements",
+    "summary": "Eligibility criteria and application process for study permits in Canada.",
+    "personas": ["student", "newcomer"],
+    "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Study permit requirements vary by institution and program. Verify current requirements with official sources."
+  },
+  {
+    "id": "reg-004",
+    "title": "Health Insurance Coverage",
+    "summary": "Provincial health insurance eligibility and coverage details for new residents.",
+    "personas": ["newcomer", "family", "worker"],
+    "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-care-system.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Health insurance coverage varies by province. Check your provincial health authority for specific eligibility requirements."
+  },
+  {
+    "id": "reg-005",
+    "title": "Tax Filing Obligations",
+    "summary": "Canadian tax filing requirements for residents and newcomers, including deadlines and documentation.",
+    "personas": ["worker", "student", "newcomer", "family"],
+    "sourceUrl": "https://www.canada.ca/en/revenue-agency.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Tax regulations are complex and change annually. Consult a tax professional for personalized advice."
+  },
+  {
+    "id": "reg-006",
+    "title": "Social Insurance Number (SIN) Requirements",
+    "summary": "Requirements for obtaining a Social Insurance Number, essential for employment and government services.",
+    "personas": ["newcomer", "worker", "student"],
+    "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "SIN requirements may vary based on immigration status. Verify current requirements with Service Canada."
+  },
+  {
+    "id": "reg-007",
+    "title": "Provincial Driver's License Regulations",
+    "summary": "Requirements for obtaining a driver's license in Canadian provinces, including international license conversion.",
+    "personas": ["newcomer", "worker", "family"],
+    "sourceUrl": "https://www.icbc.com/driver-licensing/Pages/default.aspx",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Driver's license regulations vary by province. Check your provincial licensing authority for specific requirements."
+  },
+  {
+    "id": "reg-008",
+    "title": "Employment Standards and Rights",
+    "summary": "Basic employment rights including minimum wage, working hours, and workplace safety regulations.",
+    "personas": ["worker", "student", "newcomer"],
+    "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/employment-standards.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Employment standards vary by province and territory. Consult your provincial employment standards office for specific regulations."
+  },
+  {
+    "id": "reg-009",
+    "title": "Child Benefit and Family Support Programs",
+    "summary": "Government programs providing financial support to families with children, including eligibility criteria.",
+    "personas": ["family", "newcomer"],
+    "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Benefit amounts and eligibility criteria may change. Verify current information with the Canada Revenue Agency."
+  },
+  {
+    "id": "reg-010",
+    "title": "Housing and Tenant Rights",
+    "summary": "Tenant rights and responsibilities, including rental agreements, deposits, and dispute resolution.",
+    "personas": ["newcomer", "student", "worker", "family"],
+    "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/industry-innovation-and-leadership/industry-expertise/rental-housing",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Tenant rights vary by province. Consult your provincial residential tenancy authority for specific regulations."
+  },
+  {
+    "id": "reg-011",
+    "title": "Education Enrollment Requirements",
+    "summary": "Requirements for enrolling children in public schools and adults in post-secondary education.",
+    "personas": ["student", "family", "newcomer"],
+    "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/new-life-canada/education.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Education requirements vary by province and institution. Contact your local school board or institution for specific requirements."
+  },
+  {
+    "id": "reg-012",
+    "title": "Banking and Financial Regulations",
+    "summary": "Regulations for opening bank accounts, credit history establishment, and financial services for newcomers.",
+    "personas": ["newcomer", "student", "worker", "family"],
+    "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking.html",
+    "checkedOn": "2024-01-15",
+    "disclaimer": "Banking regulations and requirements may vary by financial institution. Consult your bank for specific account requirements."
+  }
+]
